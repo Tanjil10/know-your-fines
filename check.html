@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Check your business · Know Your Fines</title>
+  <meta name="description" content="A free self-check: which Canadian anti-money-laundering duties likely apply to your business, and where businesses like yours have been fined.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg class="kmark" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" fill="currentColor"/><rect x="7.5" y="7.5" width="33" height="33" fill="none" style="stroke:var(--k-bg)" stroke-width=".9" opacity=".75"/><path d="M17 13.5v21M32 13.5 18.8 25.2M24.4 20.4 32.6 34.5" fill="none" style="stroke:var(--k-bg)" stroke-width="3.6"/><rect x="35.6" y="35.6" width="3.4" height="3.4" style="fill:var(--k-acc)"/></svg><span>Know Your Fines</span></a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="check.html" aria-current="page">Self-check</a>
+        <a href="dataset.html">Dataset</a>
+        <a href="insights.html">Insights</a>
+        <a href="methods.html">Methods</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+  <div class="notice" role="note">
+    <div class="wrap">Independent project. Not affiliated with or endorsed by FINTRAC or the Government of Canada. Not legal advice.</div>
+  </div>
+
+  <section class="page-hero">
+    <div class="wrap" style="display:block">
+      <span class="eyebrow">Know your fines, then fix them</span>
+      <h1>Check your business in 3 minutes</h1>
+      <p class="lede">Tell us what your business does. We work out which anti-money-laundering duties likely apply, ask where you stand on each, and show where to start, ranked by how often businesses like yours have been fined for it.</p>
+    </div>
+  </section>
+
+  <main class="wrap ck">
+    <div class="cgrid">
+      <div class="flow">
+        <ol class="fsteps c4" id="csteps"><li><b>1 &middot; What you do</b>Your activities</li><li><b>2 &middot; How you operate</b>Staff, cash, province</li><li><b>3 &middot; Where you stand</b>Each duty</li><li><b>4 &middot; Your result</b>Where to start</li></ol>
+        <div class="fbody" id="cbody" aria-live="polite"><p>Loading&hellip;</p></div>
+      </div>
+      <aside class="cside" aria-label="About this check">
+        <div class="panel pad"><div class="lab">What we ask, and why</div>
+          <p><b>What you do</b> decides whether the rules apply. Being covered depends on activities, such as selling property as an agent or exchanging currency, not on revenue or size.</p>
+          <p><b>Staff, cash and crypto</b> decide which duties apply: a written training program is needed unless you are a sole proprietor with nobody acting for you, and cash and crypto reports when you receive $10,000 or more.</p>
+          <p><b>Province</b> is only used to count businesses like yours near you.</p>
+          <p><b>We don't ask</b> about your income, payroll or bills. They don't change which rules apply, and you shouldn't have to share them.</p></div>
+        <div class="panel pad"><div class="lab">How it works</div>
+          <p>Fixed rules written from FINTRAC's own pages, plus counts from our penalty data. No AI: the same answers always give the same result.</p>
+          <p>Everything runs in your browser. Your answers are never sent or stored.</p>
+          <p><a href="methods.html">How the check was built</a></p></div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="index.html"><svg class="kmark" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" fill="currentColor"/><rect x="7.5" y="7.5" width="33" height="33" fill="none" style="stroke:var(--k-bg)" stroke-width=".9" opacity=".75"/><path d="M17 13.5v21M32 13.5 18.8 25.2M24.4 20.4 32.6 34.5" fill="none" style="stroke:var(--k-bg)" stroke-width="3.6"/><rect x="35.6" y="35.6" width="3.4" height="3.4" style="fill:var(--k-acc)"/></svg><span>Know Your Fines</span></a>
+        <div class="foot-nav"><a href="check.html">Self-check</a><a href="dataset.html">Dataset</a><a href="insights.html">Insights</a><a href="methods.html">Methods</a><a href="about.html">About</a></div>
+      </div>
+      <p>Source: Financial Transactions and Reports Analysis Centre of Canada (FINTRAC), public notices of administrative monetary penalties. This is a reproduction of the versions available at the linked URLs and is not an official version. It has not been produced in affiliation with, or with the endorsement of, FINTRAC or the Government of Canada. Fonts: Michroma, Sora and JetBrains Mono, under the SIL Open Font License.</p>
+    </div>
+  </footer>
+
+  <script src="data/insights.js"></script>
+  <script src="data/data.js"></script>
+  <script src="assets/check.js"></script>
+</body>
+</html>

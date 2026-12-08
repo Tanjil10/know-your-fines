@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Know Your Fines</title>
+  <meta name="description" content="An independent, free dataset of the anti-money-laundering penalty notices FINTRAC publishes, with every violation coded to the provision it cites.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/michroma.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg class="kmark" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" fill="currentColor"/><rect x="7.5" y="7.5" width="33" height="33" fill="none" style="stroke:var(--k-bg)" stroke-width=".9" opacity=".75"/><path d="M17 13.5v21M32 13.5 18.8 25.2M24.4 20.4 32.6 34.5" fill="none" style="stroke:var(--k-bg)" stroke-width="3.6"/><rect x="35.6" y="35.6" width="3.4" height="3.4" style="fill:var(--k-acc)"/></svg><span>Know Your Fines</span></a>
+      <nav aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="check.html">Self-check</a>
+        <a href="dataset.html">Dataset</a>
+        <a href="insights.html">Insights</a>
+        <a href="methods.html">Methods</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+  <div class="notice" role="note">
+    <div class="wrap">Independent project. Not affiliated with or endorsed by FINTRAC or the Government of Canada. Not legal advice.</div>
+  </div>
+
+  <section class="hero" id="top">
+    <div class="wrap">
+      <span class="eyebrow">Canada's anti-money-laundering penalties</span>
+      <h1>Know what <em>gets fined.</em></h1>
+      <p class="lede">FINTRAC, Canada's anti-money-laundering regulator, publishes every penalty it imposes as a separate notice. We put them all in one place, with each violation tied to the rule it broke. Ask in your own words.</p>
+      <div class="askbox">
+        <form class="sin" id="ask" action="dataset.html" role="search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <label class="visually-hidden" for="ask-q">Ask about a type of business, a place, a rule or a business name</label>
+          <input id="ask-q" name="q" type="search" placeholder="Try: real estate in Ontario, restaurant, Vancouver, record keeping" autocomplete="off">
+          <button type="submit" class="go">Search</button>
+        </form>
+        <div class="try" id="ask-try"><span class="lab">Try</span>
+          <button type="button" aria-pressed="false">real estate in Ontario</button><button type="button" aria-pressed="false">restaurant</button><button type="button" aria-pressed="false">Vancouver</button><button type="button" aria-pressed="false">crypto</button><button type="button" aria-pressed="false">jewellery store</button><button type="button" aria-pressed="false">record keeping</button><button type="button" aria-pressed="false">mortgage broker</button>
+        </div>
+        <div class="out" id="ask-out" aria-live="polite" hidden></div>
+      </div>
+      <div class="hero-links"><a href="check.html">Check your own business</a><a href="#start">Not sure what to type? Answer 2 questions</a><a href="#how">How does this work?</a></div>
+    </div>
+  </section>
+
+  <section class="stats-band" aria-label="Headline totals">
+    <div class="wrap">
+      <div class="stat"><b data-count="n">&hellip;</b><span>penalty notices, every one FINTRAC lists</span></div>
+      <div class="stat"><b data-count="v">&hellip;</b><span>violations, each coded to the rule it cites</span></div>
+      <div class="stat"><b data-count="med">&hellip;</b><span>typical (median) penalty</span></div>
+      <div class="stat"><b class="accent" data-count="total">&hellip;</b><span>imposed in total</span></div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section wrap" id="start" aria-labelledby="h-start">
+      <div class="section-head">
+        <span class="kicker">Start here</span>
+        <h2 id="h-start">What gets businesses like yours fined?</h2>
+        <p>Two quick questions, then a short answer: how often businesses like yours were penalized, how much, and for which rules.</p>
+      </div>
+      <div class="flow">
+        <ol class="fsteps" id="fsteps"><li><b>1 &middot; Your business</b>What kind of business?</li><li><b>2 &middot; Where</b>Which province?</li><li><b>3 &middot; Your answer</b>What gets businesses like yours fined</li></ol>
+        <div class="fbody" id="fbody" aria-live="polite"><p>Loading&hellip;</p></div>
+      </div>
+      <p class="start-more">Want to know which duties apply to you and where to start? <a class="act ghost" href="check.html">Check your business in 3 minutes <span aria-hidden="true">&rarr;</span></a></p>
+    </section>
+
+    <section class="band-dark" id="how" aria-labelledby="h-how">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">How it works</span>
+          <h2 id="h-how">From a public notice to an answer, in six steps</h2>
+          <p>Click through it. Each step has one thing to try: where the data comes from, how it becomes a record, where AI is used and where it isn't.</p>
+        </div>
+        <div class="tour">
+          <div class="tlist" id="tlist"><div class="bar"><div class="lab" id="tcount">Step 1 of 6</div><div class="track"><div class="fill" id="tfill"></div></div></div></div>
+          <div class="stage">
+            <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><div class="url" id="turl"></div></div>
+            <div class="scene" id="scene"></div>
+            <div class="tcap"><p id="tcap" aria-live="polite"></p><div class="nav2"><button type="button" id="tback">Back</button><button type="button" class="next" id="tnext">Next</button></div></div>
+          </div>
+        </div>
+        <p class="tour-note">The notice in this tour is made up. Real records keep FINTRAC's full wording and link to the notice. <a href="methods.html">Read the full method</a>.</p>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="h-map">
+      <div class="section-head">
+        <span class="kicker">Where</span>
+        <h2 id="h-map">Penalties across Canada</h2>
+        <p>Where the penalized business is based, as FINTRAC states it. Click a province or territory.</p>
+      </div>
+      <div class="map-wrap">
+        <div class="map-card panel">
+          <div class="seg" role="group" aria-label="Colour the map by">
+            <button type="button" data-m="count" aria-pressed="true">Number of penalties</button>
+            <button type="button" data-m="amount" aria-pressed="false">Total dollars</button>
+          </div>
+          <div class="tilemap" id="tilemap"></div>
+          <div class="map-legend" aria-hidden="true">Fewer <i></i> More</div>
+          <p class="viz-note" id="map-note"></p>
+        </div>
+        <div class="map-panel panel" id="map-panel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="h-rules">
+      <div class="section-head">
+        <span class="kicker">The rules, in plain English</span>
+        <h2 id="h-rules">What the violations actually mean</h2>
+        <p>Each card is one type of obligation, with the number of violations of it in the notices.</p>
+      </div>
+      <div class="rules" id="rules"></div>
+      <p class="rules-note">Short summaries to help you read the data, not legal advice. <a href="https://fintrac-canafe.canada.ca/guidance-directives/guidance-directives-eng" rel="noopener">FINTRAC's guidance</a> is the authority on what each obligation requires.</p>
+    </section>
+
+    <section class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>Dig into every notice</h2>
+          <p>Filter by type of business, province, year or rule. Open any row to read FINTRAC's own words.</p>
+        </div>
+        <div class="cta">
+          <a class="btn btn-primary" href="dataset.html">Open the dataset <span aria-hidden="true">&rarr;</span></a>
+          <a class="btn btn-ghost" href="insights.html">See the charts</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-label="Read this first">
+      <div class="callout panel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg>
+        <p><strong>Read this first.</strong> This site shows only what FINTRAC published, with a link to each notice. It describes what was penalized; it doesn't predict who will be penalized next, and it is not a substitute for FINTRAC's guidance or advice from a compliance professional.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="index.html"><svg class="kmark" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" fill="currentColor"/><rect x="7.5" y="7.5" width="33" height="33" fill="none" style="stroke:var(--k-bg)" stroke-width=".9" opacity=".75"/><path d="M17 13.5v21M32 13.5 18.8 25.2M24.4 20.4 32.6 34.5" fill="none" style="stroke:var(--k-bg)" stroke-width="3.6"/><rect x="35.6" y="35.6" width="3.4" height="3.4" style="fill:var(--k-acc)"/></svg><span>Know Your Fines</span></a>
+        <div class="foot-nav"><a href="check.html">Self-check</a><a href="dataset.html">Dataset</a><a href="insights.html">Insights</a><a href="methods.html">Methods</a><a href="about.html">About</a></div>
+      </div>
+      <p>Source: Financial Transactions and Reports Analysis Centre of Canada (FINTRAC), public notices of administrative monetary penalties. This is a reproduction of the versions available at the linked URLs and is not an official version. It has not been produced in affiliation with, or with the endorsement of, FINTRAC or the Government of Canada. Fonts: Michroma, Sora and JetBrains Mono, under the SIL Open Font License.</p>
+    </div>
+  </footer>
+
+  <script src="data/insights.js"></script>
+  <script src="data/data.js"></script>
+  <script src="assets/ask.js"></script>
+  <script src="assets/home.js"></script>
+  <script src="assets/guide.js"></script>
+</body>
+</html>

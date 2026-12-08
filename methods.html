@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Methods · Know Your Fines</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <!-- Generated from docs/methods.md by src/build_methods_page.py. Edit the Markdown, not this file. -->
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg class="kmark" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" fill="currentColor"/><rect x="7.5" y="7.5" width="33" height="33" fill="none" style="stroke:var(--k-bg)" stroke-width=".9" opacity=".75"/><path d="M17 13.5v21M32 13.5 18.8 25.2M24.4 20.4 32.6 34.5" fill="none" style="stroke:var(--k-bg)" stroke-width="3.6"/><rect x="35.6" y="35.6" width="3.4" height="3.4" style="fill:var(--k-acc)"/></svg><span>Know Your Fines</span></a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="check.html">Self-check</a>
+        <a href="dataset.html">Dataset</a>
+        <a href="insights.html">Insights</a>
+        <a href="methods.html" aria-current="page">Methods</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+  <div class="notice" role="note">
+    <div class="wrap">Independent project. Not affiliated with or endorsed by FINTRAC or the Government of Canada. Not legal advice.</div>
+  </div>
+
+  <section class="page-hero has-art">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Methods</span>
+        <h1>How the data is made</h1>
+        <p class="lede">The short version is below. Open any section for the full detail: sources, rules, checks and the limits of the data.</p>
+      </div>
+      <svg class="page-art" viewBox="0 0 380 230" aria-hidden="true"><defs><filter id="ps" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="7" dy="7" stdDeviation="0" flood-color="#0b0b0c" flood-opacity="1"/></filter></defs>
+        <g filter="url(#ps)">
+          <rect x="16" y="34" width="130" height="170" rx="0" fill="#ffffff"/>
+          <g fill="#dcdbd5"><rect x="32" y="56" width="96" height="8" rx="0"/><rect x="32" y="74" width="80" height="8" rx="0"/><rect x="32" y="128" width="90" height="8" rx="0"/><rect x="32" y="146" width="70" height="8" rx="0"/><rect x="32" y="164" width="96" height="8" rx="0"/></g>
+          <rect x="30" y="94" width="100" height="14" rx="0" fill="#c6f135" opacity=".5"/>
+          <rect x="236" y="20" width="128" height="190" rx="0" fill="#ffffff"/>
+          <g font-family="Sora, sans-serif" font-size="11" font-weight="800" fill="#0b0b0c">
+            <circle cx="258" cy="56" r="11" fill="#0b0b0c"/><path d="M253 56l3.5 3.5 6.5-7" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><rect x="276" y="52" width="70" height="8" rx="0" fill="#a9a9a3"/>
+            <circle cx="258" cy="98" r="11" fill="#0b0b0c"/><path d="M253 98l3.5 3.5 6.5-7" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><rect x="276" y="94" width="58" height="8" rx="0" fill="#a9a9a3"/>
+            <circle cx="258" cy="140" r="11" fill="#0b0b0c"/><path d="M253 140l3.5 3.5 6.5-7" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><rect x="276" y="136" width="66" height="8" rx="0" fill="#a9a9a3"/>
+            <circle cx="258" cy="182" r="11" fill="#c6f135"/><path d="M253 182l3.5 3.5 6.5-7" stroke="#0b0b0c" stroke-width="2.6" fill="none" stroke-linecap="round"/><rect x="276" y="178" width="50" height="8" rx="0" fill="#a9a9a3"/>
+          </g>
+        </g>
+        <path d="M160 118h56m-12-12l12 12-12 12" stroke="#c6f135" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section class="section">
+      <ol class="steps">
+        <li class="step">
+          <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg></div>
+          <div><h3>Collect</h3><p>Every notice on FINTRAC's list is downloaded politely and saved exactly as published.</p></div>
+        </li>
+        <li class="step">
+          <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></div>
+          <div><h3>Read</h3><p>A rule-based program pulls out the business, sector, amount, dates and each violation.</p></div>
+        </li>
+        <li class="step">
+          <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8" r="1.4"/></svg></div>
+          <div><h3>Code</h3><p>Each violation is matched to the section of the law FINTRAC cites, then given a plain-English category.</p></div>
+        </li>
+        <li class="step">
+          <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+          <div><h3>Verify</h3><p>Every record is checked against its saved notice (AI-assisted), and automated checks run on each update.</p></div>
+        </li>
+        <li class="step">
+          <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M6 20v-6M11 20V8M16 20v-9M21 4l-5 4-5-3-5 4"/></svg></div>
+          <div><h3>Publish</h3><p>A searchable table, charts and free CSV downloads, each row linked to FINTRAC's notice.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <span class="kicker">The full method</span>
+        <h2>Every step, in detail</h2>
+      </div>
+      <div class="method-list">
+    <details class="method-section panel" id="what-this-dataset-is" open><summary><h2>What this dataset is</h2></summary><div class="method-body">
+    <p>A structured copy of the administrative monetary penalty notices that the Financial Transactions and Reports Analysis Centre of Canada (FINTRAC) publishes on its website. FINTRAC publishes each penalty as a short prose notice. This dataset turns those notices into tables: one row per penalty, one row per violation, and the legal provision each violation cites.</p>
+    <p>It is an independent project. It is not affiliated with, or endorsed by, FINTRAC or the Government of Canada, and it is not legal advice.</p>
+    </div></details>
+    <details class="method-section panel" id="sources"><summary><h2>Sources</h2></summary><div class="method-body">
+    <div class="table-scroll"><table><thead><tr><th scope="col">Source</th><th scope="col">Used for</th></tr></thead><tbody><tr><td>FINTRAC, "Public notice of administrative monetary penalties" (<a href="https://fintrac-canafe.canada.ca/pen/4-eng" rel="noopener">https://fintrac-canafe.canada.ca/pen/4-eng</a>) and each linked notice</td><td>Every record</td></tr><tr><td>FINTRAC, "FINTRAC results by the numbers 2025-26"</td><td>Comparison with FINTRAC's yearly counts and totals</td></tr><tr><td>FINTRAC, "Administrative monetary penalties: changes following legislative amendments"</td><td>The penalty-regime field</td></tr><tr><td>FINTRAC, "Change to public notices for administrative monetary penalties" (backgrounder)</td><td>Why older notices give less detail</td></tr><tr><td>Justice Laws: the Act and the Regulations, current and point-in-time versions; Canada Gazette, Part II, SOR/2019-240</td><td>Reading the legal citations</td></tr><tr><td>Law-firm and news summaries (named on each record)</td><td>Some appeal outcomes, labelled as secondary</td></tr><tr><td>FINTRAC, "Who must report" (<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/re-ed-eng" rel="noopener">https://fintrac-canafe.canada.ca/reporting-declaration/info/re-ed-eng</a>), the compliance program guide, the sector pages for real estate, money services businesses, precious metals dealers, accountants and mortgage businesses, and the guidance on electronic funds transfer and casino disbursement reports, all read 2026-12-08</td><td>The search's "is my business covered?" answers and the self-check</td></tr></tbody></table></div>
+    </div></details>
+    <details class="method-section panel" id="how-the-notices-were-collected"><summary><h2>How the notices were collected</h2></summary><div class="method-body">
+    <ul><li>The list page and every notice it links to were downloaded once, on 2026-11-25, at least 2 seconds apart, with a User-Agent that names the project. FINTRAC publishes no robots.txt; its terms of use allow non-commercial reproduction with attribution.</li><li>Each page was saved exactly as received, with the time, HTTP status and a SHA-256 fingerprint. All parsing reads the saved copies, never the live site.</li><li>Updates: the pages are re-collected at most once a month and compared with the saved archive; new, changed and removed notices are logged.</li></ul>
+    </div></details>
+    <details class="method-section panel" id="how-the-notices-were-turned-into-records"><summary><h2>How the notices were turned into records</h2></summary><div class="method-body">
+    <ul><li>A rule-based program reads each saved page. Two page layouts exist: notices from 2023 list violations as "Violation #1, #2 ..." entries; older notices use a single panel. Both are handled.</li><li><strong>Penalty fields</strong> (entity, sector, location, amount, dates, number of violations, status) come from the one-sentence summary on FINTRAC's list page, which follows a standard pattern; the detail page is the cross-check.</li><li><strong>Each violation</strong> keeps FINTRAC's heading (the failure and the legal citation), FINTRAC's description of what went wrong, and the severity where the notice states it.</li><li><strong>FINTRAC's own words are kept beside every field we derive.</strong> "Verbatim" means FINTRAC's words in FINTRAC's order; the only change is collapsing repeated spaces and line breaks. A check confirms every heading and description appears word for word in the saved page.</li><li>Where a rule cannot read a field with confidence, the field is left empty with a note saying why. Nothing is guessed.</li></ul>
+    </div></details>
+    <details class="method-section panel" id="how-violations-are-classified"><summary><h2>How violations are classified</h2></summary><div class="method-body">
+    <ol><li>Each violation is coded by the <strong>legal provision FINTRAC cites</strong>, for example paragraph 156(1)(b) of the Regulations (written compliance policies and procedures). Because the provision is printed on the notice, anyone can repeat the coding and get the same answer.</li><li>When a violation cites both the Act and the Regulations, the first Regulations provision cited is used to classify it; all citations are kept.</li><li>Each provision belongs to one obligation category, for example "Compliance program: risk assessment". The categories follow the structure of the law: risk assessment, training, the effectiveness review and the compliance officer are parts of the compliance program. Each provision's category and the reason for it are listed in <code>data/reference/obligation_categories.csv</code>.</li><li>On June 1, 2021 the Regulations were restructured (SOR/2019-240) and the compliance-program requirements moved from section 71 to section 156. Old and new numbers share categories, so years can be compared.</li><li>Citations are recorded <strong>as FINTRAC wrote them</strong>. Five name the wrong law for the section cited (for example "Regulations, paragraph 11.1" for a section of the Act); each keeps FINTRAC's wording and is linked to the correct provision.</li></ol>
+    </div></details>
+    <details class="method-section panel" id="how-the-records-were-checked"><summary><h2>How the records were checked</h2></summary><div class="method-body">
+    <ul><li><strong>Every record was verified against its source notice</strong>, not a sample: 93 penalties and 340 violations. The verification was <strong>AI-assisted, not manual</strong>: an AI assistant (Claude) read each record beside its saved FINTRAC page, helped by a second, independent program that re-reads every page with separate rules and lists every disagreement (1,484 comparisons).</li><li>Results: all 340 violations and 90 of 93 penalties were correct as read. Three penalties were corrected: two cities (each notice names the business's base as well as its branches) and one sector. Every correction is logged with the original value beside the corrected one.</li><li><strong>Automated checks</strong> run on every update: no duplicate records; the number of violations a notice states equals the number found; every record traces to its saved page, unchanged since collection; dates agree across the list page, the detail page and the URL; amounts on the list page also appear on the detail page; no withheld name appears in any public file.</li><li>Fields were extracted by rule-based code, not by an AI model; AI was used only to verify the extracted records against the source.</li></ul>
+    </div></details>
+    <details class="method-section panel" id="appeal-outcomes"><summary><h2>Appeal outcomes</h2></summary><div class="method-body">
+    <p>A penalty can be appealed to the Federal Court. FINTRAC does not always update a notice after the court decides, so each outcome on this site says where it comes from:</p>
+    <ul><li><strong>FINTRAC's notice</strong> (6 penalties): the outcome as FINTRAC states it.</li><li><strong>Secondary source</strong> (4): a law-firm or news summary, named on the record. Not confirmed against the decision itself.</li><li><strong>None found</strong> (24): an appeal was filed; no decision was found.</li></ul>
+    <p>No outcome is yet taken directly from a court decision.</p>
+    </div></details>
+    <details class="method-section panel" id="comparing-with-fintrac-s-annual-figures"><summary><h2>Comparing with FINTRAC's annual figures</h2></summary><div class="method-body">
+    <p>FINTRAC reports how many notices of violation it <strong>issued</strong> in each fiscal year (1 April to 31 March) and their total. A published notice gives two other dates: when the penalty was <strong>imposed</strong>, and when the notice was <strong>published</strong>. The three are different events, so the counts are compared but are not expected to match. Reasons they can differ by design: the time between issuing a notice of violation, imposing the penalty and publishing it; amounts changed by representations or appeal; notices not yet published; and notices removed after five years, which means the earliest years are incomplete. The year-by-year comparison is in the data-quality report.</p>
+    </div></details>
+    <details class="method-section panel" id="fields-that-need-care"><summary><h2>Fields that need care</h2></summary><div class="method-body">
+    <ul><li><strong>Amount.</strong> Totals use the amount <strong>as imposed</strong>, which is the figure FINTRAC publishes. Where a notice reports a different amount after an appeal, that amount is shown beside it, never substituted.</li><li><strong>Penalty regime.</strong> Bill C-12 received Royal Assent on 26 March 2026 and created a new penalty framework; FINTRAC applies the existing policy to violations that occurred entirely before that date. A penalty imposed (or, if no date is stated, published) before 26 March 2026 is coded as the earlier policy. Later penalties are "not stated" unless the notice says which framework applied, because notices do not give violation dates.</li><li><strong>Severity</strong> appears only where FINTRAC states it (mostly newer notices); elsewhere it is blank, not inferred.</li><li><strong>Sector</strong> follows FINTRAC's description of the business, not its name. One notice names no sector and is coded "Other".</li><li><strong>Status.</strong> "Will pay" or "is paying" is recorded as "case closed; full payment to follow", not as paid.</li></ul>
+    </div></details>
+    <details class="method-section panel" id="the-search-and-the-self-check"><summary><h2>The search and the self-check</h2></summary><div class="method-body">
+    <p>These two tools help people use the data. Neither uses AI, and neither changes any record.</p>
+    <ul><li><strong>Search in your own words.</strong> Hand-written word lists turn everyday words into a type of business, a province, a city, a rule or a business name (for example "realtor" means real estate, "KYC" means client identification). A word for a business that is not on FINTRAC's list of who must report, such as "restaurant", gets an explanation and a link to that list instead of an empty result. The lists are in <code>site/assets/ask.js</code>.</li><li><strong>Check your business.</strong> The visitor ticks what the business does, answers four yes-or-no questions (staff, company, cash of $10,000 or more, virtual currency of $10,000 or more) and picks a province, then says yes, no or not sure for each duty that applies. The result names the types of reporting business they likely are, using the trigger FINTRAC states (for example, a precious metals dealer is covered once it buys or sells $10,000 or more in one transaction), and lists the duties they marked no or not sure, most often fined first. "Most often fined" is the share of penalized businesses of the same type whose notice cites that rule, counted once per notice; it shows what FINTRAC has fined for most often, not anyone's chance of being fined. Each duty has a one-line "where to start" summary and a link to FINTRAC's guidance. The written training program is left out only for a sole proprietor with nobody acting for them, the one exemption FINTRAC gives. A printed result carries a line saying it is from an independent project, not FINTRAC.</li><li><strong>What the check does not do.</strong> It does not ask about income, payroll or bills, because coverage depends on activities, not size. It cannot see anyone's records, so it never says a business is compliant. The duties are simplified, some details (for example which transfers count for money services businesses) are left to FINTRAC's guidance, and it is not legal advice. Answers stay in the visitor's browser and are never sent or stored. A visitor who ticks none of the activities is told the rules probably do not apply, with examples of businesses that are covered because of what they do (a builder selling new homes, a shop selling jewellery for $10,000 or more).</li></ul>
+    </div></details>
+    <details class="method-section panel" id="limits"><summary><h2>Limits</h2></summary><div class="method-body">
+    <ul><li>93 notices is a small set. The data describes what was penalized and published; it does not predict who will be penalized next.</li><li>A few very large penalties dominate the totals, so charts use counts and medians and show outliers separately.</li><li>Published penalties are not all non-compliance: they show what FINTRAC chose to penalize and publish.</li><li>Notices before December 2023 describe violations more briefly.</li></ul>
+    </div></details>
+    <details class="method-section panel" id="names-and-expired-notices"><summary><h2>Names and expired notices</h2></summary><div class="method-body">
+    <p>This site shows the penalized business or person as FINTRAC published them; the Act requires FINTRAC to publish that name. A name comes off this site at the earlier of: five years after FINTRAC published the notice, or the day FINTRAC removes it. After that the record stays in totals only, without the name, the location, the link or FINTRAC's wording. Individuals who are not the penalized party, such as a director named in a notice, are never shown. The site shows only what FINTRAC published, with no commentary on any business.</p>
+    </div></details>
+    <details class="method-section panel" id="attribution"><summary><h2>Attribution</h2></summary><div class="method-body">
+    <p>Source: Financial Transactions and Reports Analysis Centre of Canada (FINTRAC), public notices of administrative monetary penalties. This is a reproduction of the versions available at the linked URLs and is not an official version. It has not been produced in affiliation with, or with the endorsement of, FINTRAC or the Government of Canada.</p>
+    </div></details>
+    <details class="method-section panel" id="update-log"><summary><h2>Update log</h2></summary><div class="method-body">
+    <div class="table-scroll"><table><thead><tr><th scope="col">Date</th><th scope="col">Change</th></tr></thead><tbody><tr><td>2026-11-25</td><td>First collection: 93 notices.</td></tr><tr><td>2026-12-06</td><td>All records verified against source; categories, appeal outcomes and naming rules set.</td></tr></tbody></table></div>
+    </div></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="index.html"><svg class="kmark" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" fill="currentColor"/><rect x="7.5" y="7.5" width="33" height="33" fill="none" style="stroke:var(--k-bg)" stroke-width=".9" opacity=".75"/><path d="M17 13.5v21M32 13.5 18.8 25.2M24.4 20.4 32.6 34.5" fill="none" style="stroke:var(--k-bg)" stroke-width="3.6"/><rect x="35.6" y="35.6" width="3.4" height="3.4" style="fill:var(--k-acc)"/></svg><span>Know Your Fines</span></a>
+        <div class="foot-nav"><a href="check.html">Self-check</a><a href="dataset.html">Dataset</a><a href="insights.html">Insights</a><a href="methods.html">Methods</a><a href="about.html">About</a></div>
+      </div>
+      <p>Source: Financial Transactions and Reports Analysis Centre of Canada (FINTRAC), public notices of administrative monetary penalties. This is a reproduction of the versions available at the linked URLs and is not an official version. It has not been produced in affiliation with, or with the endorsement of, FINTRAC or the Government of Canada. Fonts: Michroma, Sora and JetBrains Mono, under the SIL Open Font License.</p>
+    </div>
+  </footer>
+</body>
+</html>

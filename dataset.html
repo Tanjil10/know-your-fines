@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Penalty dataset · Know Your Fines</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg class="kmark" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" fill="currentColor"/><rect x="7.5" y="7.5" width="33" height="33" fill="none" style="stroke:var(--k-bg)" stroke-width=".9" opacity=".75"/><path d="M17 13.5v21M32 13.5 18.8 25.2M24.4 20.4 32.6 34.5" fill="none" style="stroke:var(--k-bg)" stroke-width="3.6"/><rect x="35.6" y="35.6" width="3.4" height="3.4" style="fill:var(--k-acc)"/></svg><span>Know Your Fines</span></a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="check.html">Self-check</a>
+        <a href="dataset.html" aria-current="page">Dataset</a>
+        <a href="insights.html">Insights</a>
+        <a href="methods.html">Methods</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+  <div class="notice" role="note">
+    <div class="wrap">Independent project. Not affiliated with or endorsed by FINTRAC or the Government of Canada. Not legal advice.</div>
+  </div>
+
+  <section class="page-hero has-art">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Dataset</span>
+        <h1>Every FINTRAC penalty notice</h1>
+        <p class="lede">One row per notice. Search in your own words or pick from the menus, then open a row to see each violation, the rule it cites and FINTRAC's own words. New here? <a href="index.html#start">Answer 2 quick questions</a> instead.</p>
+      </div>
+      <svg class="page-art" viewBox="0 0 380 230" aria-hidden="true"><defs><filter id="ps" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="7" dy="7" stdDeviation="0" flood-color="#0b0b0c" flood-opacity="1"/></filter></defs>
+        <g filter="url(#ps)">
+          <rect x="20" y="22" width="300" height="186" rx="0" fill="#ffffff"/>
+          <rect x="20" y="22" width="300" height="38" rx="0" fill="#e6e5df"/><rect x="20" y="44" width="300" height="16" fill="#e6e5df"/>
+          <rect x="38" y="36" width="60" height="9" rx="0" fill="#a9a9a3"/><rect x="118" y="36" width="70" height="9" rx="0" fill="#a9a9a3"/><rect x="218" y="36" width="50" height="9" rx="0" fill="#a9a9a3"/>
+          <g fill="#dcdbd5"><rect x="38" y="76" width="64" height="9" rx="0"/><rect x="118" y="76" width="86" height="9" rx="0"/>
+          <rect x="38" y="142" width="58" height="9" rx="0"/><rect x="118" y="142" width="70" height="9" rx="0"/>
+          <rect x="38" y="174" width="70" height="9" rx="0"/><rect x="118" y="174" width="90" height="9" rx="0"/></g>
+          <rect x="28" y="100" width="284" height="30" rx="0" fill="#c6f135" opacity=".22"/>
+          <rect x="38" y="110" width="66" height="9" rx="0" fill="#0b0b0c"/><rect x="118" y="110" width="80" height="9" rx="0" fill="#0b0b0c"/>
+          <rect x="218" y="72" width="54" height="18" rx="0" fill="#c6f135"/><rect x="218" y="106" width="64" height="18" rx="0" fill="#c6f135"/><rect x="218" y="138" width="44" height="18" rx="0" fill="#c6f135"/><rect x="218" y="170" width="58" height="18" rx="0" fill="#7fa400"/>
+        </g>
+        <circle cx="300" cy="150" r="40" fill="rgba(253,251,246,.6)" stroke="#0b0b0c" stroke-width="10"/>
+        <circle cx="300" cy="150" r="34" fill="none" stroke="#c6f135" stroke-width="2.5"/>
+        <path d="M329 179l24 24" stroke="#c6f135" stroke-width="16" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <p class="status-banner" id="status-banner" role="status">Loading data…</p>
+
+    <form class="filters panel" id="filters" role="search" aria-label="Filter penalties">
+      <label class="q-wide">Search in your own words
+        <input type="search" id="q" placeholder="A business name, a city, a type of business or a rule, e.g. realtor in Ontario" autocomplete="off">
+      </label>
+      <label>Type of business <select id="sector"></select></label>
+      <label>Province <select id="province"></select></label>
+      <label>Year <select id="year"></select></label>
+      <label>Rule broken <select id="category"></select></label>
+      <label>Sort by
+        <select id="sort">
+          <option value="date-desc">Newest first</option>
+          <option value="date-asc">Oldest first</option>
+          <option value="amount-desc">Largest penalty</option>
+          <option value="amount-asc">Smallest penalty</option>
+        </select>
+      </label>
+      <details class="more-filters">
+        <summary>More filters</summary>
+        <label>Penalty rules in force <select id="regime"></select></label>
+        <p class="fine">Bill C-12 created a new penalty framework on 26 March 2026. Penalties imposed before then fall under the older policy; for later ones the notice usually doesn't say which applied.</p>
+      </details>
+      <div class="actions"><button type="reset" id="clear-filters">Clear all</button></div>
+    </form>
+    <div class="out ds-answer" id="ds-answer" aria-live="polite" hidden></div>
+
+    <div class="summary" id="summary" aria-live="polite"></div>
+    <p class="downloads">Download all records (CSV, UTF-8): <a href="data/penalties.csv" download>&darr; penalties.csv</a> <a href="data/violations.csv" download>&darr; violations.csv</a></p>
+
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Published</th>
+            <th scope="col">Business</th>
+            <th scope="col">Type of business</th>
+            <th scope="col">Prov.</th>
+            <th scope="col" class="num">Amount</th>
+            <th scope="col" class="num">Violations</th>
+            <th scope="col">Rules broken</th>
+            <th scope="col">Source</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="index.html"><svg class="kmark" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" fill="currentColor"/><rect x="7.5" y="7.5" width="33" height="33" fill="none" style="stroke:var(--k-bg)" stroke-width=".9" opacity=".75"/><path d="M17 13.5v21M32 13.5 18.8 25.2M24.4 20.4 32.6 34.5" fill="none" style="stroke:var(--k-bg)" stroke-width="3.6"/><rect x="35.6" y="35.6" width="3.4" height="3.4" style="fill:var(--k-acc)"/></svg><span>Know Your Fines</span></a>
+        <div class="foot-nav"><a href="check.html">Self-check</a><a href="dataset.html">Dataset</a><a href="insights.html">Insights</a><a href="methods.html">Methods</a><a href="about.html">About</a></div>
+      </div>
+      <p>Source: Financial Transactions and Reports Analysis Centre of Canada (FINTRAC), public notices of administrative monetary penalties. This is a reproduction of the versions available at the linked URLs and is not an official version. It has not been produced in affiliation with, or with the endorsement of, FINTRAC or the Government of Canada. Fonts: Michroma, Sora and JetBrains Mono, under the SIL Open Font License.</p>
+    </div>
+  </footer>
+
+  <script src="data/insights.js"></script>
+  <script src="data/data.js"></script>
+  <script src="assets/ask.js"></script>
+  <script src="assets/dataset.js"></script>
+</body>
+</html>

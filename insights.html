@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Insights · Know Your Fines</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg class="kmark" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" fill="currentColor"/><rect x="7.5" y="7.5" width="33" height="33" fill="none" style="stroke:var(--k-bg)" stroke-width=".9" opacity=".75"/><path d="M17 13.5v21M32 13.5 18.8 25.2M24.4 20.4 32.6 34.5" fill="none" style="stroke:var(--k-bg)" stroke-width="3.6"/><rect x="35.6" y="35.6" width="3.4" height="3.4" style="fill:var(--k-acc)"/></svg><span>Know Your Fines</span></a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="check.html">Self-check</a>
+        <a href="dataset.html">Dataset</a>
+        <a href="insights.html" aria-current="page">Insights</a>
+        <a href="methods.html">Methods</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+  <div class="notice" role="note">
+    <div class="wrap">Independent project. Not affiliated with or endorsed by FINTRAC or the Government of Canada. Not legal advice.</div>
+  </div>
+
+  <section class="page-hero has-art">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Insights</span>
+        <h1>Who gets fined, and for what</h1>
+        <p class="lede">Counts and medians from every penalty notice FINTRAC has published. Hover or tap a bar for detail; every chart also has a table view.</p>
+        <nav class="jump" aria-label="Jump to a chart">
+          <a href="#fig-timeline">Every penalty</a>
+          <a href="#fig-sector">Sectors</a>
+          <a href="#fig-category">Types of failure</a>
+          <a href="#fig-heat">Sector by failure</a>
+          <a href="#fig-year">Over time</a>
+          <a href="#fig-outliers">Largest penalties</a>
+        </nav>
+      </div>
+      <svg class="page-art" viewBox="0 0 380 230" aria-hidden="true"><defs><filter id="ps" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="7" dy="7" stdDeviation="0" flood-color="#0b0b0c" flood-opacity="1"/></filter></defs>
+        <g filter="url(#ps)">
+          <rect x="14" y="40" width="176" height="170" rx="0" fill="#ffffff"/>
+          <rect x="32" y="60" width="80" height="8" rx="0" fill="#a9a9a3"/>
+          <g fill="#0b0b0c"><rect x="32" y="84" width="128" height="14" rx="0"/><rect x="32" y="106" width="116" height="14" rx="0"/><rect x="32" y="128" width="46" height="14" rx="0"/><rect x="32" y="150" width="40" height="14" rx="0"/></g>
+          <rect x="32" y="172" width="30" height="14" rx="0" fill="#9c3dd6"/>
+          <rect x="204" y="14" width="164" height="124" rx="0" fill="#ffffff"/>
+          <g stroke="#e6e5df"><line x1="220" y1="50" x2="352" y2="50"/><line x1="220" y1="80" x2="352" y2="80"/><line x1="220" y1="110" x2="352" y2="110"/></g>
+          <g fill="#0b0b0c"><circle cx="232" cy="98" r="6"/><circle cx="250" cy="88" r="8"/><circle cx="268" cy="104" r="5"/><circle cx="290" cy="84" r="7"/><circle cx="312" cy="96" r="6"/><circle cx="336" cy="80" r="8"/></g>
+          <circle cx="322" cy="40" r="8" fill="#9c3dd6"/>
+          <rect x="216" y="152" width="140" height="64" rx="0" fill="#ffffff"/>
+          <circle cx="250" cy="184" r="20" fill="none" stroke="#d5ece9" stroke-width="10"/>
+          <circle cx="250" cy="184" r="20" fill="none" stroke="#0b0b0c" stroke-width="10" stroke-dasharray="103 126" transform="rotate(-90 250 184)"/>
+          <rect x="282" y="172" width="58" height="9" rx="0" fill="#a9a9a3"/><rect x="282" y="188" width="40" height="9" rx="0" fill="#dcdbd5"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <main class="wrap viz-root">
+    <p class="status-banner" id="ins-status" role="status">Loading…</p>
+
+    <section class="kpis" id="kpis" aria-label="Headline numbers"></section>
+
+    <figure class="viz-card" id="fig-timeline">
+      <figcaption>
+        <h2>Every penalty, one dot each</h2>
+        <p>Each dot is one penalty notice, placed by the date FINTRAC published it and by its amount. Bigger dots cite more violations. Amounts use a log scale, so each gridline is ten times the one below. Hover for detail; click a dot to open the record.</p>
+      </figcaption>
+      <div class="timeline-tools">
+        <label>Highlight a sector <select id="tl-sector"><option value="">All sectors</option></select></label>
+        <span class="legend-line" style="margin:0"><span>Penalty</span><span style="--c: var(--highlight)">Very large penalty (see below)</span></span>
+      </div>
+      <div class="timeline" data-chart="timeline"></div>
+    </figure>
+
+    <div class="viz-grid">
+      <figure class="viz-card" id="fig-sector">
+        <figcaption>
+          <h2>Penalties by sector</h2>
+          <p>Number of penalty notices, by FINTRAC's description of the business.</p>
+        </figcaption>
+        <div class="viz" data-chart="sector"></div>
+        <details class="table-view"><summary>Table view</summary><div data-table="sector"></div></details>
+      </figure>
+
+      <figure class="viz-card" id="fig-program">
+        <figcaption>
+          <h2>Compliance-program failures</h2>
+          <p>Share of each sector's penalties with at least one violation of the compliance program (officer, policies, risk assessment, training, effectiveness review or high-risk measures).</p>
+        </figcaption>
+        <div class="viz" data-chart="program"></div>
+        <details class="table-view"><summary>Table view</summary><div data-table="program"></div></details>
+      </figure>
+    </div>
+
+    <figure class="viz-card" id="fig-category">
+      <figcaption>
+        <h2>Violations by type of failure</h2>
+        <p>All violations, grouped by the legal provision FINTRAC cites (<a href="methods.html">how this is coded</a>).</p>
+      </figcaption>
+      <div class="viz" data-chart="category"></div>
+      <details class="table-view"><summary>Table view</summary><div data-table="category"></div></details>
+    </figure>
+
+    <figure class="viz-card" id="fig-heat">
+      <figcaption>
+        <h2>Which failures each sector was penalized for</h2>
+        <p>Number of violations in each sector and category. Darker cells are a bigger share of that sector's violations, so rows can be compared even when sectors differ in size.</p>
+      </figcaption>
+      <div class="heat-scroll"><div class="heat" data-chart="heat"></div></div>
+      <div class="heat-scale" aria-hidden="true">Smaller share <i></i> Larger share of the sector's violations</div>
+      <details class="table-view"><summary>Table view</summary><div data-table="heat"></div></details>
+    </figure>
+
+    <figure class="viz-card" id="fig-year">
+        <figcaption>
+          <h2>Penalties by fiscal year imposed</h2>
+          <p>Fiscal years run April to March. Early years are incomplete (notices stay listed about five years) and the latest year is still in progress.</p>
+        </figcaption>
+        <div class="viz" data-chart="year"></div>
+        <details class="table-view"><summary>Table view</summary><div data-table="year"></div></details>
+      </figure>
+
+      <figure class="viz-card" id="fig-revocations">
+        <figcaption>
+          <h2>Money services businesses with revoked registration</h2>
+          <p id="rev-context">FINTRAC can also revoke an MSB's registration: a second kind of enforcement, beside penalties.</p>
+        </figcaption>
+        <div class="viz" data-chart="revocations"></div>
+        <details class="table-view"><summary>Table view</summary><div data-table="revocations"></div></details>
+      </figure>
+
+    <figure class="viz-card" id="fig-outliers">
+      <figcaption>
+        <h2>The very large penalties, shown separately</h2>
+        <p id="outlier-rule"></p>
+      </figcaption>
+      <div class="viz" data-chart="outliers"></div>
+      <details class="table-view" open><summary>Table view</summary><div data-table="outliers"></div></details>
+    </figure>
+  </main>
+
+  <div class="viz-tooltip" id="viz-tooltip" role="tooltip" hidden></div>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="index.html"><svg class="kmark" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" fill="currentColor"/><rect x="7.5" y="7.5" width="33" height="33" fill="none" style="stroke:var(--k-bg)" stroke-width=".9" opacity=".75"/><path d="M17 13.5v21M32 13.5 18.8 25.2M24.4 20.4 32.6 34.5" fill="none" style="stroke:var(--k-bg)" stroke-width="3.6"/><rect x="35.6" y="35.6" width="3.4" height="3.4" style="fill:var(--k-acc)"/></svg><span>Know Your Fines</span></a>
+        <div class="foot-nav"><a href="check.html">Self-check</a><a href="dataset.html">Dataset</a><a href="insights.html">Insights</a><a href="methods.html">Methods</a><a href="about.html">About</a></div>
+      </div>
+      <p>Source: Financial Transactions and Reports Analysis Centre of Canada (FINTRAC), public notices of administrative monetary penalties. This is a reproduction of the versions available at the linked URLs and is not an official version. It has not been produced in affiliation with, or with the endorsement of, FINTRAC or the Government of Canada. Fonts: Michroma, Sora and JetBrains Mono, under the SIL Open Font License.</p>
+    </div>
+  </footer>
+
+  <script src="data/data.js"></script>
+  <script src="data/insights.js"></script>
+  <script src="assets/insights.js"></script>
+</body>
+</html>
